@@ -4,8 +4,8 @@
 
 - Modular Monolith.
 - Single .NET Solution.
-- One deployable application initially (`ProjectName.Host`).
-- Optional separate `ProjectName.Worker` process later, built from the same Solution and using the same module implementations/contracts.
+- One deployable application initially (`Hoshiv.Host`).
+- Optional separate `Hoshiv.Worker` process later, built from the same Solution and using the same module implementations/contracts.
 - PostgreSQL as the primary transactional store.
 - Separate schema and DbContext per data-owning module.
 - Blazor Web App for the administrative and user experience.
@@ -23,7 +23,7 @@ flowchart TB
     UI --> APP[Application Use Cases]
     API --> APP
 
-    subgraph Core[ProjectName Modular Monolith]
+    subgraph Core[Hoshiv Modular Monolith]
       APP --> ID[Identity]
       APP --> ORG[Organizations]
       APP --> GOV[Governance]

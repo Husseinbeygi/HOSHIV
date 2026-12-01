@@ -3,7 +3,7 @@
 ## 1. Deployment modes
 
 ### Mode A — All-in-One (initial)
-One `ProjectName.Host` process:
+One `Hoshiv.Host` process:
 - Blazor UI.
 - REST API.
 - Application use cases.
@@ -17,8 +17,8 @@ External dependencies:
 - Model runtime adapter process/service, selected after benchmark.
 
 ### Mode B — Split Host + Worker (later)
-- `ProjectName.Host`: UI, REST API, synchronous use cases.
-- `ProjectName.Worker`: background ingestion, indexing, maintenance, and long-running jobs.
+- `Hoshiv.Host`: UI, REST API, synchronous use cases.
+- `Hoshiv.Worker`: background ingestion, indexing, maintenance, and long-running jobs.
 - Both are built from the same Solution and use the same module implementations.
 - PostgreSQL-backed durable job queue or an established queue abstraction.
 - No business API is exposed by the Worker.

@@ -32,22 +32,22 @@ Start with projects only for implemented modules. A reasonable initial layout:
 ```text
 src/
   Hosts/
-    ProjectName.Host/
-    ProjectName.Worker/              # add when operationally needed
+    Hoshiv.Host/
+    Hoshiv.Worker/              # add when operationally needed
   UI/
-    ProjectName.UI/
+    Hoshiv.UI/
   BuildingBlocks/
-    ProjectName.Primitives/
-    ProjectName.Messaging/
-    ProjectName.Persistence/
-    ProjectName.Security.Abstractions/
-    ProjectName.Observability.Abstractions/
+    Hoshiv.Primitives/
+    Hoshiv.Messaging/
+    Hoshiv.Persistence/
+    Hoshiv.Security.Abstractions/
+    Hoshiv.Observability.Abstractions/
   Modules/
     Identity/
-      ProjectName.Identity.Domain/
-      ProjectName.Identity.Application/
-      ProjectName.Identity.Infrastructure/
-      ProjectName.Identity.Contracts/
+      Hoshiv.Identity.Domain/
+      Hoshiv.Identity.Application/
+      Hoshiv.Identity.Infrastructure/
+      Hoshiv.Identity.Contracts/
     Organizations/
     Governance/
     Agents/
@@ -59,10 +59,10 @@ src/
     Tools/
     Observability/
 tests/
-  ProjectName.UnitTests/
-  ProjectName.IntegrationTests/
-  ProjectName.ArchitectureTests/
-  ProjectName.EndToEndTests/
+  Hoshiv.UnitTests/
+  Hoshiv.IntegrationTests/
+  Hoshiv.ArchitectureTests/
+  Hoshiv.EndToEndTests/
 deploy/
 docs/
 ```

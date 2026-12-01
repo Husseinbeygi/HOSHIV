@@ -1,6 +1,6 @@
-# Enterprise AI Platform — Architecture Foundation
+# Hoshiv — Enterprise AI Platform Architecture Foundation
 
-> Working title: `ProjectName` (product name intentionally undecided)
+> Product name: `Hoshiv` (confirmed).
 
 This repository pack defines Phase 0: product boundaries, MVP scope, architecture, module ownership, security posture, deployment model, threat model, and initial architecture decision records.
 
