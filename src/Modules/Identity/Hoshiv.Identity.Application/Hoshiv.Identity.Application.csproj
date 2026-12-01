@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Identity module — application layer.
+    May reference the module Domain and other modules' Contracts only.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Hoshiv.Identity.Domain/Hoshiv.Identity.Domain.csproj" />
+    <ProjectReference Include="../../../BuildingBlocks/Hoshiv.Primitives/Hoshiv.Primitives/Hoshiv.Primitives.csproj" />
+  </ItemGroup>
+
+</Project>

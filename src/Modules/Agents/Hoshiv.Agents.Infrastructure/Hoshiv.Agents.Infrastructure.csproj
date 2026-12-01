@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Agents module — infrastructure layer.
+    Only this layer may reference EF Core / provider or database SDK packages
+    (docs/architecture/module-boundaries.md §4).
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Hoshiv.Agents.Application/Hoshiv.Agents.Application.csproj" />
+    <ProjectReference Include="../Hoshiv.Agents.Domain/Hoshiv.Agents.Domain.csproj" />
+    <ProjectReference Include="../Hoshiv.Agents.Contracts/Hoshiv.Agents.Contracts.csproj" />
+    <ProjectReference Include="../../../BuildingBlocks/Hoshiv.Messaging/Hoshiv.Messaging/Hoshiv.Messaging.csproj" />
+    <ProjectReference Include="../../../BuildingBlocks/Hoshiv.Primitives/Hoshiv.Primitives/Hoshiv.Primitives.csproj" />
+  </ItemGroup>
+
+</Project>

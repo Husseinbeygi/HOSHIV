@@ -1,0 +1,16 @@
+<Project>
+
+  <!--
+    Central package management. Versions are pinned here only when a package is first used.
+    Do not add packages speculatively.
+  -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Add <PackageVersion Include="..." Version="..." /> entries when the first slice needs them. -->
+  </ItemGroup>
+
+</Project>
